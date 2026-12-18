@@ -1,5 +1,11 @@
 # Wetware Go
 
+> [!NOTE]
+> **Historical implementation (2024–2025).** Wetware development continues in
+> [wetware/ww](https://github.com/wetware/ww). Follow the
+> [current quickstart](https://github.com/wetware/ww/blob/master/doc/tutorials/first-host.md)
+> to install Wetware. The commands below describe the earlier Go runtime.
+
 Go implementation of the Wetware distributed computing system.
 
 ## Installation
